@@ -4,6 +4,7 @@ import SiteLoading from "../components/layout/site-loading";
 import ErrorLayout from "../components/layout/error-layout";
 import React from "react";
 import AboutUsPage from "@/pages/about-us.page";
+import LoginPage from "@/pages/login-page.page";
 
 const AppRoutes = createBrowserRouter([
   {
@@ -16,6 +17,10 @@ const AppRoutes = createBrowserRouter([
         path: "/about",
         Component: AboutUsPage,
         linkTitle: "About Us",
+      },
+      {
+        path: "/login",
+        Component: LoginPage,
       },
     ],
   },

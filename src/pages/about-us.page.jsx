@@ -16,7 +16,7 @@ function AboutUsPage() {
               offering curated travel packages and personalized recommendations,
               making your next adventure seamless and exciting.
             </p>
-            <a href="/signup" className="btn btn-primary btn-lg">
+            <a href="/register" className="btn btn-primary btn-lg">
               Explore Travel Packages
             </a>
           </div>

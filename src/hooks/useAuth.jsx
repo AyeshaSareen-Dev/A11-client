@@ -40,7 +40,7 @@ export default function useAuth() {
     return unsubscribe;
   }, []);
 
-  const login = useCallback((email, password) => {
+  const login = useCallback((/** @type {string} */ email, /** @type {string} */ password) => {
     return signInWithEmailAndPassword(FirebaseAuth, email, password);
   }, []);
 
@@ -53,25 +53,25 @@ export default function useAuth() {
     return FirebaseAuth.signOut();
   }, []);
 
-  const signUp = useCallback((email, password) => {
+  const signUp = useCallback((/** @type {string} */ email, /** @type {string} */ password) => {
     return createUserWithEmailAndPassword(FirebaseAuth, email, password);
   }, []);
 
-  const setProfile = useCallback((mUser, displayName, photoURL) => {
+  const setProfile = useCallback((/** @type {import("@firebase/auth").User} */ mUser, /** @type {any} */ displayName, /** @type {any} */ photoURL) => {
     if (!mUser) throw new UserNotFoundError();
     return updateProfile(mUser, { displayName, photoURL });
   }, []);
 
-  const setPassword = useCallback((mUser, password) => {
+  const setPassword = useCallback((/** @type {import("@firebase/auth").User} */ mUser, /** @type {string} */ password) => {
     if (!mUser) throw new UserNotFoundError();
     return updatePassword(mUser, password);
   }, []);
 
-  const resetPasswordEmail = useCallback((email) => {
+  const resetPasswordEmail = useCallback((/** @type {string} */ email) => {
     return sendPasswordResetEmail(FirebaseAuth, email);
   }, []);
 
-  const uploadImage = useCallback((file, email) => {
+  const uploadImage = useCallback((/** @type {{ name: string; bytes: Blob | ArrayBuffer | Uint8Array<ArrayBufferLike>; }} */ file, /** @type {string | number | boolean} */ email) => {
     return uploadBytes(
       ref(
         FirebaseStorage,

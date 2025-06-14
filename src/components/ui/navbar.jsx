@@ -124,7 +124,7 @@ const Navbar = () => {
           <Link to="/login" className="btn btn-primary btn-sm">
             Login
           </Link>
-          <Link to="/signup" className="btn btn-success btn-sm text-white">
+          <Link to="/register" className="btn btn-success btn-sm text-white">
             Sign Up
           </Link>
         </div>

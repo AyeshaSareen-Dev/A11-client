@@ -1,4 +1,5 @@
 import Carousel from "@/components/features/home/carousel";
+import Featured from "@/components/features/home/featured";
 import { Skeleton } from "@/components/ui/skeleton";
 import React, { Suspense } from "react";
 
@@ -12,6 +13,8 @@ function HomePage() {
       >
         <Carousel />
       </Suspense>
+      
+      <Featured />
     </section>
   );
 }

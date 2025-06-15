@@ -12,6 +12,8 @@ import MyBookingsPage from "@/pages/my-bookings.page";
 import PackageDetailsPage from "@/pages/package-details.page";
 import MyPackagesPage from "@/pages/my-packages.page";
 import AddPackagePage from "@/pages/add-package.page";
+import EditPackagePage from "@/pages/edit-package.page";
+import getPackage from "@/api/package/get-package";
 
 const AppRoutes = createBrowserRouter([
   {
@@ -47,6 +49,13 @@ const AppRoutes = createBrowserRouter([
         path: "/package/:id",
         Component: PackageDetailsPage,
         title: "Packages",
+        isPrivate: true,
+      },
+      {
+        path: "/edit-package/:id",
+        Component: EditPackagePage,
+        loader: async ({ params }) => await getPackage(params.id),
+        title: "Edit Package",
         isPrivate: true,
       },
       {

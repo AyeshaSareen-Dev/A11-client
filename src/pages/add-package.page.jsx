@@ -6,7 +6,7 @@ import React from "react";
 
 function AddPackagePage() {
   const { user } = useAuth();
-  console.log("User", user);
+  // console.log("User", user);
 
   if (!user) {
     return <SiteLoading />;

@@ -13,7 +13,10 @@ const Providers = ({ children }) => {
   const isPrivate = useMemo(() => {
     const allRoutes = AppRoutes.routes[0]?.children;
     const currentRoute = allRoutes?.find(
-      (route) => route.path === location.pathname
+      (route) => {
+        if(route.path.includes(':')) return location.pathname.startsWith(route.path.split(':')[0])
+        return route.path === location.pathname
+      }
     );
     return !!currentRoute.isPrivate;
   }, [location]);

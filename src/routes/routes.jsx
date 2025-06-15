@@ -11,7 +11,7 @@ import AllPackagesPage from "@/pages/all-packages.page";
 import MyBookingsPage from "@/pages/my-bookings.page";
 import PackageDetailsPage from "@/pages/package-details.page";
 import MyPackagesPage from "@/pages/my-packages.page";
-import AddPackagesPage from "@/pages/add-package.page";
+import AddPackagePage from "@/pages/add-package.page";
 
 const AppRoutes = createBrowserRouter([
   {
@@ -21,7 +21,7 @@ const AppRoutes = createBrowserRouter([
     errorElement: <ErrorLayout />,
     children: [
       {
-        path: '/',
+        path: "/",
         Component: HomePage,
         linkTitle: "Home",
       },
@@ -29,47 +29,47 @@ const AppRoutes = createBrowserRouter([
         path: "/package",
         Component: AllPackagesPage,
         linkTitle: "All Packages",
-        title: 'All Packages'
+        title: "All Packages",
       },
       {
         path: "/add-package",
-        Component: AddPackagesPage,
-        title: 'Add Packages',
-        isPrivate: true
+        Component: AddPackagePage,
+        title: "Add Packages",
+        isPrivate: true,
       },
       {
         path: "/my-package",
         Component: MyPackagesPage,
-        title: 'Packages',
-        isPrivate: true
+        title: "Packages",
+        isPrivate: true,
       },
       {
         path: "/package/:id",
         Component: PackageDetailsPage,
-        title: 'Packages',
-        isPrivate: true
+        title: "Packages",
+        isPrivate: true,
       },
       {
         path: "/booking",
         Component: MyBookingsPage,
         linkTitle: "My Bookings",
         isPrivate: true,
-        title: 'Bookings'
+        title: "Bookings",
       },
       {
         path: "/about",
         Component: AboutUsPage,
         linkTitle: "About Us",
-        title: 'About Us'
+        title: "About Us",
       },
       {
         path: "/login",
         Component: LoginPage,
-        title: 'Login'
+        title: "Login",
       },
       {
         path: "/register",
-        title: 'Register',
+        title: "Register",
         Component: RegisterPage,
       },
     ],

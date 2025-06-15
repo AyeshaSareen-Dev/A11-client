@@ -5,6 +5,7 @@ import { RouterProvider } from "react-router";
 import AppRoutes from "./routes/routes";
 import { ToastContainer } from "react-toastify";
 import ScrollToTopProvider from "./providers/scroll-to-top-provider";
+import AuthTokenProvider from "./providers/auth-token-provicer";
 
 function App() {
   useEffect(() => {
@@ -14,7 +15,9 @@ function App() {
   return (
     <StrictMode>
       <AuthProvider>
-        <RouterProvider router={AppRoutes} />
+        <AuthTokenProvider>
+          <RouterProvider router={AppRoutes} />
+        </AuthTokenProvider>
       </AuthProvider>
       <ToastContainer />
     </StrictMode>

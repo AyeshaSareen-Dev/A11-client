@@ -1,6 +1,6 @@
 import { createBrowserRouter } from "react-router";
 import RootLayout from "../components/layout/root-layout";
-import SiteLoading from "../components/layout/site-loading";
+import SiteLoading from "@/components/ui/site-loading";
 import ErrorLayout from "../components/layout/error-layout";
 import React from "react";
 import AboutUsPage from "@/pages/about-us.page";

@@ -211,7 +211,7 @@ const Navbar = () => {
                   </Link>
                 </li>
                 {/* Theme toggle button */}
-                <div className="flex gap-1 items-center justify-between">
+                <div className="flex gap-1 items-center justify-between mt-2">
                   <p>Toggle Theme</p>
                   <input
                     type="checkbox"

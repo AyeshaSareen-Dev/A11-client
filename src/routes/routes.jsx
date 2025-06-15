@@ -6,6 +6,7 @@ import React from "react";
 import AboutUsPage from "@/pages/about-us.page";
 import LoginPage from "@/pages/login-page.page";
 import RegisterPage from "@/pages/register.page";
+import HomePage from "@/pages/home.page";
 
 const AppRoutes = createBrowserRouter([
   {
@@ -14,6 +15,10 @@ const AppRoutes = createBrowserRouter([
     HydrateFallback: SiteLoading,
     errorElement: <ErrorLayout />,
     children: [
+      {
+        path: '/',
+        Component: HomePage,
+      },
       {
         path: "/about",
         Component: AboutUsPage,

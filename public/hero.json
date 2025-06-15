@@ -1,0 +1,23 @@
+[
+    {
+        "image": "https://i.ibb.co/nMj7c070/pexels-bri-schneiter-28802-346529.jpg",
+        "title": "Reach for the skies with BookTrip",
+        "subtitle": "Our mission is to provide you with the best tour and travel experience possible. Whether you're planning a family vacation, a romantic getaway, or a solo adventure, we have the perfect itinerary for you.",
+        "buttonText": "Explore All Packages",
+        "buttonLink": "/package"
+    },
+    {
+        "image": "https://i.ibb.co/fY02PHZX/pexels-pixabay-147411.jpg",
+        "title": "Escape to paradise with BookTrip",
+        "subtitle": "Participate in our exclusive tour packages and discover breathtaking destinations around the world. Let us take you on a journey of a lifetime and create unforgettable memories together.",
+        "buttonText": "Explore All Packages",
+        "buttonLink": "/package"
+    },
+    {
+        "image": "https://i.ibb.co/RTZ4dDZM/pexels-pixabay-158063.jpg",
+        "title": "Take a break, you deserve it",
+        "subtitle": "We offer a wide range of packages to suit every budget and interest. Whether you're looking for a relaxing getaway or an adventurous adventure, we have something for everyone.",
+        "buttonText": "Explore All Packages",
+        "buttonLink": "/package"
+    }
+]

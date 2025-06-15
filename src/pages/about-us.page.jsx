@@ -47,7 +47,7 @@ function AboutUsPage() {
                   Simplify
                 </h3>
                 <p className="text-gray-600">
-                  BookTip streamlines trip planning, offering seamless booking
+                  BookTrip streamlines trip planning, offering seamless booking
                   and tailored recommendations.
                 </p>
               </div>
@@ -89,7 +89,7 @@ function AboutUsPage() {
                 </h3>
                 <p className="text-gray-600">Founder & Travel Enthusiast</p>
                 <p className="text-gray-600 mt-2 text-sm">
-                  Alex launched BookTip to inspire travelers with curated
+                  Alex launched BookTrip to inspire travelers with curated
                   journeys and seamless planning.
                 </p>
               </div>
@@ -109,7 +109,7 @@ function AboutUsPage() {
                 </h3>
                 <p className="text-gray-600">Tech Lead & Explorer</p>
                 <p className="text-gray-600 mt-2 text-sm">
-                  Sam builds the tech behind BookTip, driven by a passion for
+                  Sam builds the tech behind BookTrip, driven by a passion for
                   travel and innovation.
                 </p>
               </div>

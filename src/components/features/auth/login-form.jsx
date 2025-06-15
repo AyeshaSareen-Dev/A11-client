@@ -41,7 +41,9 @@ const LoginForm = () => {
       startLogin(async () => {
         const { email, password } = values;
         try {
-          await login(email, password);
+          const session = await login(email, password);
+          const token = await session.user.getIdToken();
+          localStorage.setItem("token", token);
           toast.success(`Login successful`);
           window.location.pathname = location.state?.from ?? "/";
         } catch (err) {
@@ -56,7 +58,9 @@ const LoginForm = () => {
   const handleGoogleLogin = useCallback(() => {
     startLogin(async () => {
       try {
-        await googleLogin();
+        const session = await googleLogin();
+        const token = await session.user.getIdToken();
+        localStorage.setItem("token", token);
         toast.success("Login successful");
         window.location.pathname = location.state?.from ?? "/";
       } catch (err) {
@@ -79,19 +83,29 @@ const LoginForm = () => {
                 <FormItem>
                   <FormLabel>Email</FormLabel>
                   <FormControl>
-                    <Input {...field} placeholder="Enter your email" />
+                    <Input placeholder="Enter your email" {...field} />
                   </FormControl>
                   <FormMessage />
                 </FormItem>
               )}
             />
 
-            <div>
-              <label htmlFor="password" className="block text-sm font-medium ">
-                Password
-              </label>
-              <PasswordInput placeholder="Enter your password" />
-            </div>
+            <FormField
+              control={form.control}
+              name="password"
+              render={({ field }) => (
+                <FormItem>
+                  <FormLabel>Password</FormLabel>
+                  <FormControl>
+                    <PasswordInput
+                      placeholder="Enter your password"
+                      {...field}
+                    />
+                  </FormControl>
+                  <FormMessage />
+                </FormItem>
+              )}
+            />
 
             <div>
               <Button

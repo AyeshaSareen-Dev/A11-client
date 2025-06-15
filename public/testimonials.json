@@ -1,0 +1,27 @@
+[
+  {
+    "name": "Emma Wilson",
+    "image": "https://picsum.photos/seed/trip1/200/300",
+    "feedback": "BookTrip made planning my beach getaway so easy! The interface is intuitive, and I found the perfect coastal retreat in minutes."
+  },
+  {
+    "name": "Liam Chen",
+    "image": "https://picsum.photos/seed/trip2/200/300",
+    "feedback": "Loved the seamless booking process for my mountain hiking trip. The app's recommendations were spot-on!"
+  },
+  {
+    "name": "Sofia Martinez",
+    "image": "https://picsum.photos/seed/trip3/200/300",
+    "feedback": "I booked a city tour through BookTrip, and everything was perfectly organized. Highly recommend this app!"
+  },
+  {
+    "name": "Noah Patel",
+    "image": "https://picsum.photos/seed/trip4/200/300",
+    "feedback": "The app helped me find a last-minute deal for a weekend escape. Super user-friendly and reliable!"
+  },
+  {
+    "name": "Ava Thompson",
+    "image": "https://picsum.photos/seed/trip5/200/300",
+    "feedback": "BookTrip's customer support was amazing when I needed to tweak my itinerary. My vacation was flawless!"
+  }
+]

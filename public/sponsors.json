@@ -1,0 +1,22 @@
+[
+  {
+    "name": "Acme Inc.",
+    "website": "https://www.acme.inc",
+    "logo": "https://picsum.photos/seed/company1/200/300"
+  },
+  {
+    "name": "TravelEasy Co.",
+    "website": "https://www.traveleasy.co",
+    "logo": "https://picsum.photos/seed/company2/200/300"
+  },
+  {
+    "name": "GlobeTrotter Ltd.",
+    "website": "https://www.globetrotter.ltd",
+    "logo": "https://picsum.photos/seed/company3/200/300"
+  },
+  {
+    "name": "Wanderlust Ventures",
+    "website": "https://www.wanderlust.ventures",
+    "logo": "https://picsum.photos/seed/company4/200/300"
+  }
+]

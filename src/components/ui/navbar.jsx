@@ -13,6 +13,8 @@ import { Tooltip } from "react-tooltip";
 import "react-tooltip/dist/react-tooltip.css";
 import useAuth from "@/hooks/useAuth";
 import SiteLogo from "./site-logo";
+import { Package } from "lucide-react";
+import { FaCogs } from "react-icons/fa";
 
 const Navbar = () => {
   const location = useLocation();
@@ -40,7 +42,12 @@ const Navbar = () => {
   const navLinks = useMemo(
     () =>
       router.routes
-        .map((item) => item.children.filter((item) => item.linkTitle))
+        .map((item) =>
+          item.children.filter((item) => {
+            if (item.isPrivate && !user) return false;
+            return !!item.linkTitle;
+          })
+        )
         .flat(),
     []
   );
@@ -157,7 +164,7 @@ const Navbar = () => {
               </label>
               <ul
                 tabIndex={0}
-                className="mt-3 z-[1] p-2 shadow menu menu-sm dropdown-content border-accent border bg-base-100 rounded-box w-52"
+                className="mt-3 z-[1] p-2 shadow menu menu-sm dropdown-content border-secondary-content border bg-base-100 rounded-box w-52"
               >
                 <li className="px-2 gap-2 py-2 text-sm font-semibold">
                   <div className="flex justify-center mb-4">
@@ -174,7 +181,7 @@ const Navbar = () => {
                     ) : (
                       <TextAvatar
                         text={user.displayName}
-                        className="w-16 h-16"
+                        className="w-16 h-16 shrink-0"
                       />
                     )}
                   </div>
@@ -183,12 +190,32 @@ const Navbar = () => {
                     <p>{user.email}</p>
                   </div>
                 </li>
+
+                <li className="mt-2">
+                  <Link
+                    to="/add-package"
+                    className="btn btn-sm btn-info text-white text-xs"
+                  >
+                    <Package className="size-4" />
+                    Add Package
+                  </Link>
+                </li>
+
+                <li className="mt-2">
+                  <Link
+                    to="/my-package"
+                    className="btn btn-sm btn-info text-white text-xs"
+                  >
+                    <FaCogs className="size-4" />
+                    Manage My Packages
+                  </Link>
+                </li>
                 {/* Theme toggle button */}
                 <div className="flex gap-1 items-center justify-between">
                   <p>Toggle Theme</p>
                   <input
                     type="checkbox"
-                    className="toggle toggle-success"
+                    className="toggle"
                     checked={theme === "dark"}
                     onChange={handleThemeToggle}
                   />

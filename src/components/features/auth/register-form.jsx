@@ -68,9 +68,12 @@ const RegisterForm = () => {
   const handleGoogleLogin = useCallback(() => {
     startSignup(async () => {
       try {
-        const creds = await googleLogin();
-
-        toast.success(`Signup successful! Welcome ${creds?.user?.displayName}`);
+        const session = await googleLogin();
+        const token = await session.user.getIdToken();
+        localStorage.setItem("token", token);
+        toast.success(
+          `Signup successful! Welcome ${session?.user?.displayName}`
+        );
         navigate("/");
       } catch (err) {
         console.error("Google login error:", err);

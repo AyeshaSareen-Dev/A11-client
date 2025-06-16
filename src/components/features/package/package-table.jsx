@@ -6,7 +6,7 @@ import cn from "@/utils/cn";
 import { useSuspenseQuery } from "@tanstack/react-query";
 import { MoreVertical, RefreshCcw } from "lucide-react";
 import React, { useCallback } from "react";
-import { FaSearch, FaTrash } from "react-icons/fa";
+import { FaEye, FaSearch, FaTrash } from "react-icons/fa";
 import { Link, useNavigate, useSearchParams } from "react-router";
 
 const TABLE_HEADERS = [
@@ -105,6 +105,7 @@ function PackageTable({ variant = "default" }) {
                   <th key={header}>{header}</th>
                 ))}
                 {variant === "user" && <th>Actions</th>}
+                <th></th>
               </tr>
             </thead>
             <tbody>
@@ -179,6 +180,10 @@ function PackageTable({ variant = "default" }) {
                       </ul>
                     </td>
                   )}
+                  <td>
+                    <Link to={`/package/${pkg.id}`} className="btn btn-info"><FaEye/>View</Link>
+                    
+                  </td>
                 </tr>
               ))}
             </tbody>
@@ -189,6 +194,7 @@ function PackageTable({ variant = "default" }) {
                   <th key={header}>{header}</th>
                 ))}
                 {variant === "user" && <th>Actions</th>}
+                <th></th>
               </tr>
             </tfoot>
           </table>

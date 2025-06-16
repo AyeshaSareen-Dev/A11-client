@@ -49,6 +49,7 @@ const AppRoutes = createBrowserRouter([
         path: "/package/:id",
         Component: PackageDetailsPage,
         title: "Packages",
+        loader: async ({ params }) => await getPackage(params.id),
         isPrivate: true,
       },
       {

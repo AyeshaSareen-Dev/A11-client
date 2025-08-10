@@ -22,8 +22,8 @@ const Footer = () => {
           <ul className="flex flex-col sm:flex-row gap-4 sm:gap-6 font-medium text-xs">
             {[
               { path: "/about", linkTitle: "About Us" },
-              { path: "#privacy-policy", linkTitle: "Privacy Policy" },
-              { path: "#terms-conditions", linkTitle: "Terms & Conditions" },
+              { path: "/privacy-policy", linkTitle: "Privacy Policy" },
+              { path: "/terms-conditions", linkTitle: "Terms & Conditions" },
             ].map((link) => (
               <li key={link.path}>
                 <Link

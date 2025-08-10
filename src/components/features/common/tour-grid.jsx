@@ -4,10 +4,10 @@ import { useSuspenseQuery } from "@tanstack/react-query";
 import React from "react";
 import PackageCard from "../home/package-card";
 
-function TourGrid() {
+function TourGrid({ limit = 6 }) {
   const { isFetching, error, data } = useSuspenseQuery({
-    queryKey: ["packages"],
-    queryFn: async () => await getPackages(1, 6),
+    queryKey: ["packages", limit],
+    queryFn: async () => await getPackages(1, limit),
   });
 
   if (error && !isFetching) {

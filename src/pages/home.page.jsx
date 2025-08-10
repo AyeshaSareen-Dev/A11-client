@@ -1,6 +1,8 @@
 import TourGridSkeleton from "@/components/features/common/tour-grid-skeleton";
 import Carousel from "@/components/features/home/carousel";
 import Featured from "@/components/features/home/featured";
+import Newsletter from "@/components/features/home/newsletter";
+import Recent from "@/components/features/home/recent";
 import Sponsors from "@/components/features/home/sponsors";
 import Testimonials from "@/components/features/home/testimonials";
 import { Skeleton } from "@/components/ui/skeleton";
@@ -19,6 +21,8 @@ function HomePage() {
       
       <Featured />
 
+      <Recent />
+
       <Suspense fallback={<TourGridSkeleton cards={3} />}>
         <Testimonials/>
       </Suspense>
@@ -26,6 +30,8 @@ function HomePage() {
       <Suspense fallback={<TourGridSkeleton cards={3} />}>
         <Sponsors/>
       </Suspense>
+
+      <Newsletter/>
     </section>
   );
 }
